@@ -6,6 +6,9 @@
 **Engine release:** `ivxxbeats/DartLab-Genome` tag `v0.1.0-preview`, commit `31a25e2038fe7c1e89965b9f1e69ca21f9af3a29`  
 **Environment:** Linux x86_64, Python 3.14.4, standard-library engines; SciPy 1.18.1 used only for an independent LP oracle  
 **Evidence repository:** <https://github.com/manhliemcn4euwlu-source/dartlab-real-network-1618>
+**Public discussion comment:** <https://github.com/ivxxbeats/DartLab-Genome/discussions/8#discussioncomment-20855256>  
+**Proof screenshots:** <https://envs.sh/b2YloVeL.png>, <https://envs.sh/LqPIECwl.png>  
+**POIDH claim:** #1618, claim 11549, submitted 2026-12-29 (pending review)
 
 ## 1. Question
 
